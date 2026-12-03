@@ -397,15 +397,15 @@ export function createCenterTrayTexture(
   ctx.lineWidth = 2;
   ctx.strokeRect(-298, -62, 596, 124);
 
-  // Embossed MONOPOLY lettering
+  // Embossed TYCOON lettering
   ctx.fillStyle = '#2c0707';
   ctx.font = 'bold 82px Georgia, "Times New Roman", serif';
   ctx.textAlign = 'center';
   ctx.textBaseline = 'middle';
-  ctx.fillText('MONOPOLY', 3, 6);
+  ctx.fillText('TYCOON', 3, 6);
 
   ctx.fillStyle = '#f7ebd0';
-  ctx.fillText('MONOPOLY', 0, 2);
+  ctx.fillText('TYCOON', 0, 2);
 
   // Subtitle
   ctx.fillStyle = isTycoon ? '#f7d982' : '#e4c274';

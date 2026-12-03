@@ -87,7 +87,7 @@ export function MonopolyCrestLockup({ compact = false }: { compact?: boolean }) 
       viewBox="0 0 420 104"
       className={compact ? 'h-9 w-auto' : 'h-16 sm:h-20 w-auto'}
       role="img"
-      aria-label="Monopoly Grand Tabletop Edition"
+      aria-label="Tycoon Grand Tabletop Edition"
     >
       <defs>
         <linearGradient id="brassGold" x1="0%" y1="0%" x2="100%" y2="100%">
@@ -119,7 +119,7 @@ export function MonopolyCrestLockup({ compact = false }: { compact?: boolean }) 
         fontWeight="700"
         letterSpacing="6"
       >
-        MONOPOLY
+        TYCOON
       </text>
       <text
         x="210"
@@ -131,7 +131,7 @@ export function MonopolyCrestLockup({ compact = false }: { compact?: boolean }) 
         fontWeight="700"
         letterSpacing="6"
       >
-        MONOPOLY
+        TYCOON
       </text>
       <text
         x="210"

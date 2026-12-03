@@ -1458,7 +1458,7 @@ export function RulesModal({
                 : 'bg-[#221811] text-[#d9c8a9] border-[#d4af5a]/25'
             }`}
           >
-            Classic Monopoly
+            Classic Tabletop
           </button>
         </div>
 
@@ -1477,7 +1477,7 @@ export function RulesModal({
               </p>
             </div>
             <div>
-              <h3 className="font-display text-sm font-bold text-[#e7c46e]">Instant Monopoly Victory</h3>
+              <h3 className="font-display text-sm font-bold text-[#e7c46e]">Instant Full-Set Victory</h3>
               <p className="mt-1">
                 Win immediately without waiting for bankruptcies by claiming 3 full Color Sets, all deeds along 1 full Board Side, or all 4 Railroads!
               </p>
@@ -1534,7 +1534,7 @@ export function LeaderboardModal({
   const activePlayer = getCurrentPlayer(state);
   const leaderNetWorth = rankings[0]?.netWorth ?? 0;
   const totalTableWealth = rankings.reduce((sum, r) => sum + r.netWorth, 0);
-  const modeLabel = state.gameMode === 'tycoon_rush' ? 'Tycoon Rush' : 'Classic Monopoly';
+  const modeLabel = state.gameMode === 'tycoon_rush' ? 'Tycoon Rush' : 'Classic Tabletop';
 
   const getRankBadgeStyle = (rank: number, bankrupt: boolean) => {
     if (bankrupt) {
@@ -1790,7 +1790,7 @@ export function VictoryModal({
                 : 'Defeat · Rival Won'
               : state.gameMode === 'tycoon_rush'
                 ? 'Tycoon Rush Champion'
-                : 'Monopoly Champion'}
+                : 'Grand Tycoon Champion'}
           </div>
           <h2 className="font-display text-3xl font-bold text-[#faf0da] flex items-center gap-2.5">
             <TokenIcon token={winner.token} color={winner.color} className="w-7 h-7" />

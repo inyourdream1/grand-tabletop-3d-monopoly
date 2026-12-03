@@ -1,6 +1,6 @@
-# Grand Tabletop 3D Monopoly
+# Grand Tabletop 3D Tycoon
 
-A luxury 3D tabletop Monopoly board game rendered with procedural Three.js visuals, metallic tokens, complete classic rules, Smart AI opponents, and synthesized Web Audio.
+A luxury 3D tabletop property trading board game rendered with procedural Three.js visuals, metallic tokens, complete classic rules, Smart AI opponents, and synthesized Web Audio.
 
 ## Prerequisites
 

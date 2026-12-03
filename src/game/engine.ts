@@ -103,7 +103,7 @@ export function createInitialGameState(
         id: 1,
         turn: 1,
         text: isTycoon
-          ? `Tycoon Rush begun with ${players.map((p) => p.name).join(', ')}! Instant builds, Landmarks, Takeovers & Monopoly Wins active.`
+          ? `Tycoon Rush begun with ${players.map((p) => p.name).join(', ')}! Instant builds, Landmarks, Takeovers & Full-Set Wins active.`
           : `Match begun with ${players.map((p) => p.name).join(', ')}. ${players[0]?.name ?? 'Player'} rolls first.`,
       },
     ],
@@ -610,7 +610,7 @@ export function checkTycoonVictory(state: GameState, priorityPlayerId?: string):
       ownsFullColorGroup(state.ownership, player.id, g),
     );
     if (completedSets.length >= 3) {
-      const reason = 'Triple Color Monopoly (3 Full Sets)';
+      const reason = 'Triple Color Sweep (3 Full Sets)';
       return appendLog(
         {
           ...state,
@@ -627,7 +627,7 @@ export function checkTycoonVictory(state: GameState, priorityPlayerId?: string):
 
     for (const line of BOARD_LINES) {
       if (line.spaces.every((idx) => state.ownership[idx]?.ownerId === player.id)) {
-        const reason = `Line Monopoly (${line.label})`;
+        const reason = `Line Sweep (${line.label})`;
         return appendLog(
           {
             ...state,
@@ -644,7 +644,7 @@ export function checkTycoonVictory(state: GameState, priorityPlayerId?: string):
     }
 
     if (COLOR_GROUP_SPACES.railroad.every((idx) => state.ownership[idx]?.ownerId === player.id)) {
-      const reason = 'Tourism Monopoly (All 4 Railroads)';
+      const reason = 'Railroad Sweep (All 4 Railroads)';
       return appendLog(
         {
           ...state,

@@ -29,7 +29,7 @@ async function startServer() {
   }
 
   httpServer.listen(PORT, '0.0.0.0', () => {
-    console.log(`Grand Tabletop 3D Monopoly server listening on http://0.0.0.0:${PORT}`);
+    console.log(`Grand Tabletop 3D Tycoon server listening on http://0.0.0.0:${PORT}`);
   });
 }
 

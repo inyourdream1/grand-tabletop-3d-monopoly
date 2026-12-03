@@ -1,6 +1,6 @@
 {
-  "name": "Grand Tabletop 3D Monopoly",
-  "description": "A luxury 3D tabletop Monopoly board game rendered with procedural Three.js visuals, metallic tokens, complete classic rules, Smart AI opponents, and synthesized Web Audio.",
+  "name": "Grand Tabletop 3D Tycoon",
+  "description": "A luxury 3D tabletop property trading board game rendered with procedural Three.js visuals, metallic tokens, complete classic rules, Smart AI opponents, and synthesized Web Audio.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }

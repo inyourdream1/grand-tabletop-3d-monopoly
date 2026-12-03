@@ -89,7 +89,7 @@ export function LobbyOverlay({
                 </span>
               </div>
               <p className="mt-0.5 text-[10px] leading-snug text-[#cbb893]">
-                Instant builds, Landmarks, Takeovers &amp; Monopoly Wins
+                Instant builds, Landmarks, Takeovers &amp; Full-Set Wins
               </p>
             </button>
 
