@@ -109,6 +109,11 @@ class AnnouncerVoiceEngine {
     this.activePriority = 0;
   }
 
+  private resolvePublicUrl(url: string): string {
+    const base = (import.meta as { env?: { BASE_URL?: string } }).env?.BASE_URL ?? '/';
+    return url.startsWith('/') ? `${base.replace(/\/$/, '')}${url}` : url;
+  }
+
   private async loadStaticUrl(url: string): Promise<boolean> {
     if (!isStaticAnnouncerUrl(url)) {
       return false;
@@ -122,7 +127,7 @@ class AnnouncerVoiceEngine {
 
     const promise = (async () => {
       try {
-        const res = await fetch(url);
+        const res = await fetch(this.resolvePublicUrl(url));
         if (!res.ok) {
           return false;
         }
@@ -230,7 +235,7 @@ class AnnouncerVoiceEngine {
     }
 
     try {
-      const el = new Audio(chosenUrl);
+      const el = new Audio(this.resolvePublicUrl(chosenUrl));
       el.volume = 0.65;
       el.onended = () => {
         if (this.activeHtmlAudio === el) {
